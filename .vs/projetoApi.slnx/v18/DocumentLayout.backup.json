@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\dev\\projetoApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EDC382DC-ED51-2B12-8F97-9624CA7BEEF7}|projetoApi\\projetoApi.csproj|c:\\dev\\projetoapi\\projetoapi\\shared\\entity\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDC382DC-ED51-2B12-8F97-9624CA7BEEF7}|projetoApi\\projetoApi.csproj|solutionrelative:projetoapi\\shared\\entity\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDC382DC-ED51-2B12-8F97-9624CA7BEEF7}|projetoApi\\projetoApi.csproj|c:\\dev\\projetoapi\\projetoapi\\application\\usecases\\createuserusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDC382DC-ED51-2B12-8F97-9624CA7BEEF7}|projetoApi\\projetoApi.csproj|solutionrelative:projetoapi\\application\\usecases\\createuserusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDC382DC-ED51-2B12-8F97-9624CA7BEEF7}|projetoApi\\projetoApi.csproj|c:\\dev\\projetoapi\\projetoapi\\application\\dtos\\responseuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDC382DC-ED51-2B12-8F97-9624CA7BEEF7}|projetoApi\\projetoApi.csproj|solutionrelative:projetoapi\\application\\dtos\\responseuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDC382DC-ED51-2B12-8F97-9624CA7BEEF7}|projetoApi\\projetoApi.csproj|c:\\dev\\projetoapi\\projetoapi\\shared\\usecase\\baseusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDC382DC-ED51-2B12-8F97-9624CA7BEEF7}|projetoApi\\projetoApi.csproj|solutionrelative:projetoapi\\shared\\usecase\\baseusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDC382DC-ED51-2B12-8F97-9624CA7BEEF7}|projetoApi\\projetoApi.csproj|c:\\dev\\projetoapi\\projetoapi\\application\\dtos\\createuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDC382DC-ED51-2B12-8F97-9624CA7BEEF7}|projetoApi\\projetoApi.csproj|solutionrelative:projetoapi\\application\\dtos\\createuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDC382DC-ED51-2B12-8F97-9624CA7BEEF7}|projetoApi\\projetoApi.csproj|c:\\dev\\projetoapi\\projetoapi\\domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDC382DC-ED51-2B12-8F97-9624CA7BEEF7}|projetoApi\\projetoApi.csproj|solutionrelative:projetoapi\\domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDC382DC-ED51-2B12-8F97-9624CA7BEEF7}|projetoApi\\projetoApi.csproj|c:\\dev\\projetoapi\\projetoapi\\application\\dtos\\updateuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDC382DC-ED51-2B12-8F97-9624CA7BEEF7}|projetoApi\\projetoApi.csproj|solutionrelative:projetoapi\\application\\dtos\\updateuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CreateUserUseCase.cs",
+              "DocumentMoniker": "C:\\dev\\projetoApi\\projetoApi\\Application\\UseCases\\CreateUserUseCase.cs",
+              "RelativeDocumentMoniker": "projetoApi\\Application\\UseCases\\CreateUserUseCase.cs",
+              "ToolTip": "C:\\dev\\projetoApi\\projetoApi\\Application\\UseCases\\CreateUserUseCase.cs",
+              "RelativeToolTip": "projetoApi\\Application\\UseCases\\CreateUserUseCase.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAYwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T23:34:48.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ResponseUserDTO.cs",
+              "DocumentMoniker": "C:\\dev\\projetoApi\\projetoApi\\Application\\DTOs\\ResponseUserDTO.cs",
+              "RelativeDocumentMoniker": "projetoApi\\Application\\DTOs\\ResponseUserDTO.cs",
+              "ToolTip": "C:\\dev\\projetoApi\\projetoApi\\Application\\DTOs\\ResponseUserDTO.cs",
+              "RelativeToolTip": "projetoApi\\Application\\DTOs\\ResponseUserDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T23:33:39.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UpdateUserDTO.cs",
+              "DocumentMoniker": "C:\\dev\\projetoApi\\projetoApi\\Application\\DTOs\\UpdateUserDTO.cs",
+              "RelativeDocumentMoniker": "projetoApi\\Application\\DTOs\\UpdateUserDTO.cs",
+              "ToolTip": "C:\\dev\\projetoApi\\projetoApi\\Application\\DTOs\\UpdateUserDTO.cs",
+              "RelativeToolTip": "projetoApi\\Application\\DTOs\\UpdateUserDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T23:32:54.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CreateUserDTO.cs",
+              "DocumentMoniker": "C:\\dev\\projetoApi\\projetoApi\\Application\\DTOs\\CreateUserDTO.cs",
+              "RelativeDocumentMoniker": "projetoApi\\Application\\DTOs\\CreateUserDTO.cs",
+              "ToolTip": "C:\\dev\\projetoApi\\projetoApi\\Application\\DTOs\\CreateUserDTO.cs",
+              "RelativeToolTip": "projetoApi\\Application\\DTOs\\CreateUserDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T23:30:43.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BaseUseCase.cs",
+              "DocumentMoniker": "C:\\dev\\projetoApi\\projetoApi\\Shared\\UseCase\\BaseUseCase.cs",
+              "RelativeDocumentMoniker": "projetoApi\\Shared\\UseCase\\BaseUseCase.cs",
+              "ToolTip": "C:\\dev\\projetoApi\\projetoApi\\Shared\\UseCase\\BaseUseCase.cs",
+              "RelativeToolTip": "projetoApi\\Shared\\UseCase\\BaseUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T22:50:48.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\dev\\projetoApi\\projetoApi\\Shared\\Entity\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "projetoApi\\Shared\\Entity\\BaseEntity.cs",
+              "ToolTip": "C:\\dev\\projetoApi\\projetoApi\\Shared\\Entity\\BaseEntity.cs",
+              "RelativeToolTip": "projetoApi\\Shared\\Entity\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T22:45:00.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\dev\\projetoApi\\projetoApi\\Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "projetoApi\\Domain\\Entities\\User.cs",
+              "ToolTip": "C:\\dev\\projetoApi\\projetoApi\\Domain\\Entities\\User.cs",
+              "RelativeToolTip": "projetoApi\\Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T22:42:09.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
